@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "promotions": "Promotions",
+    "locations": "Locations",
+    "blog": "Blog",
+    "order": "Order"
+  },
+  "hero": {
+    "slogan": "Taste the Real Difference",
+    "sub": "The most delicious burgers in Namangan",
+    "cta_menu": "View Menu",
+    "cta_order": "Place Order",
+    "title_top": "Taste",
+    "title_red": "The Real",
+    "title_bottom": "Difference",
+    "badge_top": "Very",
+    "badge_main": "Popular",
+    "since": "Serving since 2015"
+  },
+  "home": {
+    "popular_title": "Our Popular Dishes",
+    "popular_tag": "Menu",
+    "locations_title": "Choose the nearest branch",
+    "locations_tag": "Our Locations",
+    "reviews_title": "What our customers say?",
+    "reviews_tag": "Reviews",
+    "cta_title": "Order a delicious burger!",
+    "cta_button": "Shop Now",
+    "instagram_title": "Follow us on Instagram",
+    "telegram_button": "Join our Telegram channel"
+  },
+  "menu": {
+    "title": "All Delicious Dishes",
+    "desc": "Burgers, lavash and many other delicious dishes prepared for you from the best ingredients.",
+    "all": "All",
+    "search_placeholder": "Search food...",
+    "not_found": "Nothing found",
+    "not_found_desc": "There are no dishes available for your search."
+  },
+  "common": {
+    "view_on_map": "View on Map",
+    "order_now": "Order Now",
+    "working_hours": "Working Hours",
+    "address": "Address",
+    "phone": "Phone",
+    "all_rights_reserved": "All rights reserved",
+    "currency": "UZS",
+    "add_to_cart": "To Cart"
+  }
+}

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Barlow Condensed", sans-serif;
+
+  --color-primary: #E82020;
+  --color-accent: #3AAA35;
+  --color-brand-black: #111111;
+  --color-brand-gray: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-gray text-brand-black font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-tight {
+    letter-spacing: -0.05em;
+  }
+  .leading-extreme {
+    line-height: 0.85;
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "menu": "Menyu",
+    "promotions": "Aksiyalar",
+    "locations": "Filiallar",
+    "blog": "Blog",
+    "order": "Buyurtma"
+  },
+  "hero": {
+    "slogan": "Haqiqiy ta'm sezasiz",
+    "sub": "Namanganning eng mazali burgerlari",
+    "cta_menu": "Menyuni ko'rish",
+    "cta_order": "Buyurtma berish",
+    "title_top": "Haqiqiy",
+    "title_red": "Ta'm",
+    "title_bottom": "Sezasiz",
+    "badge_top": "Eng",
+    "badge_main": "Xaridorbop",
+    "since": "2015-yildan beri xizmatda"
+  },
+  "home": {
+    "popular_title": "Mashhur taomlarimiz",
+    "popular_tag": "Menyu",
+    "locations_title": "Sizga yaqin filialni tanlang",
+    "locations_tag": "Manzillarimiz",
+    "reviews_title": "Mijozlarimiz nima deydi?",
+    "reviews_tag": "Fikrlar",
+    "cta_title": "Mazali burger buyurtma qiling!",
+    "cta_button": "Hoziroq xarid qilish",
+    "instagram_title": "Bizni Instagramda kuzating",
+    "telegram_button": "Telegram kanalimizga qo'shiling"
+  },
+  "menu": {
+    "title": "Barcha mazali taomlar",
+    "desc": "Siz uchun eng sara ingredientlardan tayyorlangan burgerlar, lavashlar va boshqa ko'plab lazzatli taomlar.",
+    "all": "Barchasi",
+    "search_placeholder": "Taom qidirish...",
+    "not_found": "Hech nima topilmadi",
+    "not_found_desc": "Qidiruv bo'yicha hech qanday taom mavjud emas."
+  },
+  "common": {
+    "view_on_map": "Xaritada ko'rish",
+    "order_now": "Buyurtma berish",
+    "working_hours": "Ish vaqti",
+    "address": "Manzil",
+    "phone": "Telefon",
+    "all_rights_reserved": "Barcha huquqlar himoyalangan",
+    "currency": "so'm",
+    "add_to_cart": "Savatga"
+  }
+}
